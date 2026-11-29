@@ -886,5 +886,44 @@
       "Chrome OS": 199,
       "UNIX": 1
     }
+  },
+  {
+    "Timestamp": "2026-11-29 17:30:07",
+    "Realtime_App": 77986,
+    "Realtime_Web": 101157,
+    "First_Open_Diff_Android_30min": 126,
+    "First_Open_Diff_iOS_30min": 496,
+    "First_Open_Diff_Total_30min": 622,
+    "First_View_Realtime_Total": 64148,
+    "First_Open_Acumulado_Android": 46669,
+    "First_Open_Acumulado_iOS": 42257,
+    "First_Open_Acumulado_Total": 88926,
+    "Device_Category_Mobile": 126565,
+    "Device_Category_Tablet": 942,
+    "Device_Category_Desktop": 16638,
+    "Device_Category_TV": 0,
+    "Device_Category_Other": 0,
+    "Browsers": {
+      "Chrome": 60619,
+      "Safari": 41751,
+      "Safari (in-app)": 24838,
+      "Android Webview": 8484,
+      "Samsung Internet": 3733,
+      "Edge": 1989,
+      "Firefox": 1639,
+      "Opera": 629,
+      "Mozilla Compatible Agent": 22,
+      "YaBrowser": 15,
+      "Amazon Silk": 1
+    },
+    "Browser_OS": {
+      "iOS": 72372,
+      "Android": 54770,
+      "Windows": 11818,
+      "Macintosh": 3638,
+      "Linux": 1114,
+      "Chrome OS": 225,
+      "UNIX": 1
+    }
   }
 ]
